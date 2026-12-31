@@ -1,0 +1,10 @@
+pedido_id,data,cliente,categoria,produto,quantidade,preco_unitario,status
+1001,2026-01-05,Ana Silva,Eletronicos,Fone Bluetooth,2,150.00,Concluido
+1002,2026-01-12,Bruno Souza,Casa,Cafeteira,1,280.00,concluido
+1003,2026-01-20,Carla Dias,Livros,Python Fluente,1,120.00,Cancelado
+1004,2026-02-03,Ana Silva,Eletronicos,Teclado Mecanico,1,320.00, concluido 
+1005,2026-02-14,Daniel Lima,Casa,Luminaria LED,3,75.50,Concluido
+1005,2026-02-14,Daniel Lima,Casa,Luminaria LED,3,75.50,Concluido
+1006,2026-03-01,Eva Rocha,Livros,Clean Code,2,95.00,concluido
+1007,2026-03-10,Fabio Alves,Eletronicos,Mouse Sem Fio,2,110.00,pendente
+1008,2026-03-18,Bruno Souza,Eletronicos,Monitor 24,1,850.00,CONCLUIDO

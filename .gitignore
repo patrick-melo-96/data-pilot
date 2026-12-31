@@ -1,0 +1,23 @@
+# Variáveis de ambiente e chaves de API
+.env
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configurações de editor e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefatos do PyInstaller (executável local)
+build/
+dist/
+*.spec
